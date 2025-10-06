@@ -1,0 +1,6 @@
+@Personal_Bookmark_Manager_HostAddress = http://localhost:5129
+
+GET {{Personal_Bookmark_Manager_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
